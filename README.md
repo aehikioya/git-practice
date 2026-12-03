@@ -1,1 +1,3 @@
-# git-practiceThis repo is for practicing Git and GitHub.
+# git-practice
+
+This repo is for practicing Git and GitHub.
